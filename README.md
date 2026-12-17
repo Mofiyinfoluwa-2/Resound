@@ -13,6 +13,16 @@ Resound is an ESP32-based audio response device. It exposes a local HTTP endpoin
 
 ## Hardware
 
+### ReSound v1.0 schematic
+
+![ReSound v1.0 schematic](docs/resound-v1-schematic.webp)
+
+The schematic above illustrates the ESP32-WROVER-B, PCM5102A DAC, PCM1808 ADC, audio input module, and speaker connections for the v1.0 design.
+
+### Demonstration video
+
+[Watch the ReSound demonstration on YouTube](https://youtu.be/Z423uMSqMtE?si=o1tddradfG_2cWn_)
+
 The sketch is configured for an ESP32 board with PSRAM and an I2S DAC such as the PCM5102A.
 
 | I2S signal | ESP32 GPIO |
